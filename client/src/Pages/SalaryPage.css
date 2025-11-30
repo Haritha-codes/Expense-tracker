@@ -1,0 +1,124 @@
+/* ---------- Page Background ---------- */
+.salary-page-bg {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: flex-start;
+  padding-top: 180px;       /* push down from top/navbar */
+  background: linear-gradient(180deg, #0A1C33 0%, #001A3D 100%);
+}
+
+/* ---------- Glass Box ---------- */
+.salary-root.card {
+  width: 90%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.1);       /* glass effect */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  color: #fff; /* text for dark bg */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Hover effect */
+.salary-root.card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Header ---------- */
+.page-head {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* ---------- Form ---------- */
+.salary-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.input:focus {
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Button ---------- */
+.btn {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .salary-root.card {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+}
+/* Elegant gradient background for input fields */
+.input, .fld {
+  background: rgba(255, 255, 255, 0.1); /* light transparent background */
+  color: #fff; /* text color */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+  border-radius: 12px;
+  padding: 10px 14px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.input:focus, .fld:focus {
+  outline: none;
+  border: 2px solid #1a73e8; /* bright color border on focus */
+  background: rgba(26, 115, 232, 0.1); /* subtle blue glow */
+  box-shadow: 0 0 8px rgba(26,115,232,0.4);
+}
+
+/* Placeholder color */
+.input::placeholder, .fld::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}

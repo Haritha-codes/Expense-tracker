@@ -1,0 +1,168 @@
+/* ---------- Page Background ---------- */
+.exp-page-bg {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: flex-start; /* top aligned */
+  padding-top: 80px;
+  background: linear-gradient(180deg, #0A1C33 0%, #001A3D 100%);
+  color: #fff;
+  flex-direction: column;
+}
+
+/* ---------- Glass Box ---------- */
+.exp-root.card {
+  width: 90%;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.1); /* glass effect */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0 auto; /* horizontal center */
+}
+
+/* ---------- Header ---------- */
+.page-head {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* ---------- Form ---------- */
+.exp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.input:focus {
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.clear-btn {
+  background: #ff4d4f;
+}
+
+.clear-btn:hover {
+  background: #c70000;
+}
+
+/* ---------- Transactions Grid ---------- */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tx-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tx-left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.unsynced {
+  font-size: 0.7rem;
+  color: #ffc107;
+  font-weight: bold;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .exp-root.card {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+/* Elegant gradient background for input fields */
+.input, .fld {
+  background: rgba(255, 255, 255, 0.1); /* light transparent background */
+  color: #fff; /* text color */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+  border-radius: 12px;
+  padding: 10px 14px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.input:focus, .fld:focus {
+  outline: none;
+  border: 2px solid #1a73e8; /* bright color border on focus */
+  background: rgba(26, 115, 232, 0.1); /* subtle blue glow */
+  box-shadow: 0 0 8px rgba(26,115,232,0.4);
+}
+
+/* Placeholder color */
+.input::placeholder, .fld::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}

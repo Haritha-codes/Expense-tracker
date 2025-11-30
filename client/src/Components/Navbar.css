@@ -1,0 +1,130 @@
+/* NAVBAR MAIN */
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  top: 0;
+  z-index: 20;
+
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+
+  animation: slideDown 0.5s ease forwards;
+}
+
+/* Slide down animation */
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* NAV RIGHT LINKS */
+.nav-right {
+  display: flex;
+  gap: 35px;
+}
+
+/* Link styling */
+.nav-link {
+  position: relative;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  transition: color 0.3s ease;
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Animate each link with delay */
+.nav-right .nav-link:nth-child(1) { animation-delay: 0.1s; }
+.nav-right .nav-link:nth-child(2) { animation-delay: 0.2s; }
+.nav-right .nav-link:nth-child(3) { animation-delay: 0.3s; }
+
+/* Hover color change */
+.nav-link:hover {
+  color: white;
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #68f3ff;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: width 0.35s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active page underline always visible */
+.nav-link.active {
+  color: #82e6ff;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Icon animation */
+.icon {
+  transform: translateY(1px);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-link:hover .icon {
+  transform: translateY(-2px);
+}
+.nav-link.active {
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #1a73e8;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
